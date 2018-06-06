@@ -3,4 +3,5 @@
 한글 입력을 위한 라이브러리.
 
 ## API Documents
-https://libhangul.github.io/libhangul-doc/
+version git: https://libhangul.github.io/libhangul-doc/git/  
+version 0.1.0: https://libhangul.github.io/libhangul-doc/0.1.0/  
